@@ -17,7 +17,7 @@ The rules I obey by, in brief, are:
 
 _2025-12-15: I've completed 2025, but when I have spare time and inclination, I'm working through 2021._
 
-**Key:**  
+**Key:**
 🟨 - 2 stars  
 🟧 - 1 star (so far...)  
 ⬜ - 0 stars because I'm probably a bit behind or still working through this year  
@@ -29,12 +29,12 @@ as it only contains 12 days of puzzles.
 
 | GitHub Repo | AoC Site | Progress | Stars |
 |----|----|----|----|
-| [My 2026](https://github.com/PaulNGilson/AoC_2026) | [AoC 2026](https://adventofcode.com/2026) | 🟨🟨🟨🟨🟦🟦🟦🟦🟦🟦🟦🟦 | <text style="color:#FFBB00">24</text> |
+| [My 2026](https://github.com/PaulNGilson/AoC_2026) | [AoC 2026](https://adventofcode.com/2026) | 🟨🟨🟨🟨🟦🟦🟦🟦🟦🟦🟦🟦 | 8 |
 | [My 2025](https://github.com/PaulNGilson/AoC_2025) | [AoC 2025](https://adventofcode.com/2025) | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 | <text style="color:#FFBB00">24</text> |
 | [My 2024](https://github.com/PaulNGilson/AoC_2024) | [AoC 2024](https://adventofcode.com/2024) | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 | <text style="color:#FFBB00">50</text> |
 | [My 2023](https://github.com/PaulNGilson/AoC_2023) | [AoC 2023](https://adventofcode.com/2023) | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 | <text style="color:#FFBB00">50</text> |
 | [My 2022](https://github.com/PaulNGilson/AoC_2022) | [AoC 2022](https://adventofcode.com/2022) | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 | <text style="color:#FFBB00">50</text> |
-| [My 2021](https://github.com/PaulNGilson/AoC_2021) | [AoC 2021](https://adventofcode.com/2021) | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨⬜⬜⬜⬜ | 42 |
+| [My 2021](https://github.com/PaulNGilson/AoC_2021) | [AoC 2021](https://adventofcode.com/2021) | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟧⬜⬜⬜ | 43 |
 | My 2020 | [AoC 2020](https://adventofcode.com/2020) | 🟨🟨⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛ | 4 |
 | My 2019 | [AoC 2019](https://adventofcode.com/2019) | ⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛ |  |
 | My 2018 | [AoC 2018](https://adventofcode.com/2018) | ⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛ |  |
