@@ -29,6 +29,7 @@ as it only contains 12 days of puzzles.
 
 | GitHub Repo | AoC Site | Progress | Stars |
 |----|----|----|----|
+| [My 2026](https://github.com/PaulNGilson/AoC_2026) | [AoC 2026](https://adventofcode.com/2026) | 🟨🟨🟨🟨🟦🟦🟦🟦🟦🟦🟦🟦 | <text style="color:#FFBB00">24</text> |
 | [My 2025](https://github.com/PaulNGilson/AoC_2025) | [AoC 2025](https://adventofcode.com/2025) | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 | <text style="color:#FFBB00">24</text> |
 | [My 2024](https://github.com/PaulNGilson/AoC_2024) | [AoC 2024](https://adventofcode.com/2024) | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 | <text style="color:#FFBB00">50</text> |
 | [My 2023](https://github.com/PaulNGilson/AoC_2023) | [AoC 2023](https://adventofcode.com/2023) | 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 | <text style="color:#FFBB00">50</text> |
